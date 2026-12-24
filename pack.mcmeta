@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": {
+      "min_inclusive": 34,
+      "max_inclusive": 34
+    },
+    "description": [
+      { "text": "QUARK ", "color": "#55DEC8", "bold": true },
+      { "text": "FAUNA", "color": "#FFC56B", "bold": true },
+      { "text": "  •  1.0.0", "color": "#E3A0FF", "bold": true }
+    ]
+  }
+}
